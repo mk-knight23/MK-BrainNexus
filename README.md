@@ -1,3 +1,5 @@
+![MK-BrainNexus — project banner](assets/banner.svg)
+
 # Aptitude Nexus
 
 A fast, browser-based math and aptitude quiz game. Pick a category and a game
